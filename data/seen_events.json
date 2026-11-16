@@ -219,10 +219,28 @@
     "date": "2027-04-20",
     "name": "Midnight Generation - Rooted Tour 2027",
     "price": "Price not published",
-    "status": "offsale",
+    "status": "onsale",
     "time": "19:00:00",
     "url": "https://www.ticketmaster.com/midnight-generation-rooted-tour-2027-denver-colorado-04-20-2027/event/1E006563D14254CD",
     "venue": "Summit Music Hall"
+  },
+  "G5vzZ_p3L0xDB": {
+    "date": "2027-06-05",
+    "name": "Outside Days",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "16:00:00",
+    "url": "https://on.fgtix.com/trk/UPT3b",
+    "venue": "Auraria Campus"
+  },
+  "G5vzZ_p3LC3De": {
+    "date": "2027-06-04",
+    "name": "Outside Days",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "16:00:00",
+    "url": "https://on.fgtix.com/trk/UPT3b",
+    "venue": "Auraria Campus"
   },
   "G5vzZ_u1mS_gk": {
     "date": "2026-09-24",
@@ -890,6 +908,15 @@
     "url": "https://www.facebook.com/JoysTableKearney",
     "venue": "Joy&#8217;s Table"
   },
+  "kearney:10138143": {
+    "date": "2027-11-10",
+    "name": "Live Music Wednesday",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "18:00:00",
+    "url": "https://www.facebook.com/JoysTableKearney",
+    "venue": "Joy&#8217;s Table"
+  },
   "kearney:192402": {
     "date": "2026-10-13",
     "name": "Kearney Symphony Orchestra  \u2013 \u201cThings that go bump in the night\u201d",
@@ -1052,6 +1079,24 @@
     "url": "https://www.facebook.com/events/1640828890882114",
     "venue": "Steinbrink Landscaping &#038; Greenhouses"
   },
+  "kearney:202697": {
+    "date": "2026-12-05",
+    "name": "Winter Market at Steinbrink\u2019s",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "10:00:00",
+    "url": "https://www.facebook.com/events/1420755833507312",
+    "venue": "Steinbrink Landscaping &#038; Greenhouses"
+  },
+  "kearney:203000": {
+    "date": "2026-11-28",
+    "name": "KVFD Holiday Dance with Rob Leines",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "20:00:00",
+    "url": "https://www.facebook.com/events/1439689947555439/",
+    "venue": "Joe&#8217;s Honky-Tonk"
+  },
   "rZ7HnEZ1Af8KuV": {
     "date": "2027-04-30",
     "name": "TWRP: The ACTION SEQUENCE TOUR",
@@ -1077,6 +1122,15 @@
     "status": "onsale",
     "time": "19:00:00",
     "url": "https://www.ticketweb.com/event/danielle-nicole-bourbon-theatre-tickets/14198614",
+    "venue": "Bourbon Theatre"
+  },
+  "rZ7HnEZ1AfoZAV": {
+    "date": "2026-12-17",
+    "name": "Downtown Lincoln Business Benefit",
+    "price": "$0.00 USD",
+    "status": "onsale",
+    "time": "18:00:00",
+    "url": "https://www.ticketweb.com/event/downtown-lincoln-business-benefit-bourbon-theatre-tickets/14440174",
     "venue": "Bourbon Theatre"
   },
   "vv17bZ_8GkMchsXu": {
