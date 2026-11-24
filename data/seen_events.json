@@ -98,6 +98,15 @@
     "url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-denver-colorado-12-09-2026/event/1E00650D99D85C06",
     "venue": "Ball Arena"
   },
+  "G5vzZ_9Awxo_g": {
+    "date": "2027-01-29",
+    "name": "Bobby Nsenga",
+    "price": "Price not published",
+    "status": "offsale",
+    "time": "21:00:00",
+    "url": "https://www.ticketmaster.com/bobby-nsenga-denver-colorado-01-29-2027/event/1E00657172891675",
+    "venue": "Ophelia's Electric Soapbox"
+  },
   "G5vzZ_A1UBhDH": {
     "date": "2026-10-10",
     "name": "gnash",
@@ -242,6 +251,15 @@
     "url": "https://on.fgtix.com/trk/UPT3b",
     "venue": "Auraria Campus"
   },
+  "G5vzZ_pU930ac": {
+    "date": "2027-04-27",
+    "name": "Jhen\u00e9 Aiko Presents: Ark to Agartha - A Westside Whimsy Experience",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "19:30:00",
+    "url": "https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-denver-colorado-04-27-2027/event/1E00656D974A426D",
+    "venue": "Ball Arena"
+  },
   "G5vzZ_u1mS_gk": {
     "date": "2026-09-24",
     "name": "Erykah Badu",
@@ -376,6 +394,24 @@
     "time": "20:00:00",
     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7bAv",
     "venue": "Mission Ballroom"
+  },
+  "Z7r9jZ1AAA--V": {
+    "date": "2027-07-20",
+    "name": "The Teskey Brothers and Durand Jones & The Indications (16 and Over)",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "19:30:00",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA--V",
+    "venue": "Mission Ballroom"
+  },
+  "Z7r9jZ1AAA_AF": {
+    "date": "2027-02-28",
+    "name": "Gabriel Jacoby (16 and Over)",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "20:00:00",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_AF",
+    "venue": "Bluebird Theatre"
   },
   "Z7r9jZ1AAe7Cp": {
     "date": "2026-12-04",
@@ -910,6 +946,24 @@
   },
   "kearney:10138143": {
     "date": "2027-11-10",
+    "name": "Live Music Wednesday",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "18:00:00",
+    "url": "https://www.facebook.com/JoysTableKearney",
+    "venue": "Joy&#8217;s Table"
+  },
+  "kearney:10138144": {
+    "date": "2027-11-17",
+    "name": "Live Music Wednesday",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "18:00:00",
+    "url": "https://www.facebook.com/JoysTableKearney",
+    "venue": "Joy&#8217;s Table"
+  },
+  "kearney:10138145": {
+    "date": "2027-11-24",
     "name": "Live Music Wednesday",
     "price": "Price not published",
     "status": "onsale",
