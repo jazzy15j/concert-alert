@@ -102,10 +102,19 @@
     "date": "2027-01-29",
     "name": "Bobby Nsenga",
     "price": "Price not published",
-    "status": "offsale",
+    "status": "onsale",
     "time": "21:00:00",
     "url": "https://www.ticketmaster.com/bobby-nsenga-denver-colorado-01-29-2027/event/1E00657172891675",
     "venue": "Ophelia's Electric Soapbox"
+  },
+  "G5vzZ_9khvgl9": {
+    "date": "2027-04-27",
+    "name": "Club Level Seating: Jhene Aiko",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "19:30:00",
+    "url": "https://www.ticketmaster.com/club-level-seating-jhene-aiko-denver-colorado-04-27-2027/event/1E0065719B075AD7",
+    "venue": "Ball Arena"
   },
   "G5vzZ_A1UBhDH": {
     "date": "2026-10-10",
@@ -402,6 +411,15 @@
     "status": "onsale",
     "time": "19:30:00",
     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA--V",
+    "venue": "Mission Ballroom"
+  },
+  "Z7r9jZ1AAAN46": {
+    "date": "2027-05-08",
+    "name": "Twiddle (16 and Over)",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "20:00:00",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAN46",
     "venue": "Mission Ballroom"
   },
   "Z7r9jZ1AAA_AF": {
@@ -964,6 +982,15 @@
   },
   "kearney:10138145": {
     "date": "2027-11-24",
+    "name": "Live Music Wednesday",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "18:00:00",
+    "url": "https://www.facebook.com/JoysTableKearney",
+    "venue": "Joy&#8217;s Table"
+  },
+  "kearney:10138146": {
+    "date": "2027-12-01",
     "name": "Live Music Wednesday",
     "price": "Price not published",
     "status": "onsale",
