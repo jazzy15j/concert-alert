@@ -107,6 +107,15 @@
     "url": "https://www.ticketmaster.com/bobby-nsenga-denver-colorado-01-29-2027/event/1E00657172891675",
     "venue": "Ophelia's Electric Soapbox"
   },
+  "G5vzZ_9NFlAyN": {
+    "date": "2027-04-27",
+    "name": "PRESIDENT: LIVE ACROSS NORTH AMERICA 2027",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "17:30:00",
+    "url": "https://www.ticketmaster.com/president-live-across-north-america-2027-denver-colorado-04-27-2027/event/1E006578C8AC5E63",
+    "venue": "Fillmore Auditorium (Denver)"
+  },
   "G5vzZ_9khvgl9": {
     "date": "2027-04-27",
     "name": "Club Level Seating: Jhene Aiko",
@@ -277,6 +286,15 @@
     "time": "19:00:00",
     "url": "https://www.ticketmaster.com/erykah-badu-denver-colorado-09-24-2026/event/1E0064D2AECD9D46",
     "venue": "Fillmore Auditorium (Denver)"
+  },
+  "G5vzZby1EhpS2": {
+    "date": "2027-03-03",
+    "name": "KGNU Presents Armand Hammer",
+    "price": "Price not published",
+    "status": "rescheduled",
+    "time": "19:00:00",
+    "url": "https://www.ticketmaster.com/kgnu-presents-armand-hammer-denver-colorado-03-03-2027/event/1E006392A76D6CCF",
+    "venue": "Marquis"
   },
   "Z7r9jZ1A7-P_t": {
     "date": "2026-10-10",
@@ -998,6 +1016,15 @@
     "url": "https://www.facebook.com/JoysTableKearney",
     "venue": "Joy&#8217;s Table"
   },
+  "kearney:10138147": {
+    "date": "2027-12-08",
+    "name": "Live Music Wednesday",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "18:00:00",
+    "url": "https://www.facebook.com/JoysTableKearney",
+    "venue": "Joy&#8217;s Table"
+  },
   "kearney:192402": {
     "date": "2026-10-13",
     "name": "Kearney Symphony Orchestra  \u2013 \u201cThings that go bump in the night\u201d",
@@ -1177,6 +1204,42 @@
     "time": "20:00:00",
     "url": "https://www.facebook.com/events/1439689947555439/",
     "venue": "Joe&#8217;s Honky-Tonk"
+  },
+  "kearney:204372": {
+    "date": "2027-01-23",
+    "name": "Southern Nights",
+    "price": "$28.00 USD",
+    "status": "onsale",
+    "time": "19:30:00",
+    "url": "https://www.theworldtheatre.org/about-us/events/southern-nights/",
+    "venue": "The World Theatre"
+  },
+  "kearney:204380": {
+    "date": "2027-04-24",
+    "name": "The Gypsy Heartbreakers",
+    "price": "$44.00 USD",
+    "status": "onsale",
+    "time": "19:30:00",
+    "url": "https://www.theworldtheatre.org/about-us/events/the-gypsy-heartbreakers/",
+    "venue": "The World Theatre"
+  },
+  "kearney:204554": {
+    "date": "2026-12-11",
+    "name": "Swing 21",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "18:00:00",
+    "url": "https://www.facebook.com/events/1130265429903507/",
+    "venue": "The Upper Room Brewery"
+  },
+  "kearney:204558": {
+    "date": "2026-12-18",
+    "name": "Kiley Barwick",
+    "price": "Price not published",
+    "status": "onsale",
+    "time": "18:00:00",
+    "url": "https://www.facebook.com/events/2649892578784427/",
+    "venue": "The Upper Room Brewery"
   },
   "rZ7HnEZ1Af8KuV": {
     "date": "2027-04-30",
